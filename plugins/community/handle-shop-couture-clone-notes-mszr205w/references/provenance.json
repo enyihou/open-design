@@ -1,0 +1,19 @@
+{
+  "candidateId": "7fff3c56-03db-451c-b87e-5b30c4e697dd",
+  "projectId": "9400a56e-354c-4c90-a665-15bcfec7f115",
+  "runId": "745fd962-6a5b-48da-93e5-dae6e8f1c6cd",
+  "conversationId": "0031fd03-695c-42f2-a6aa-e612aa22da35",
+  "provenance": {
+    "summary": "Detected from NOTES.md after a successful run.",
+    "detectedAt": 1787121991070
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "NOTES.md",
+      "label": "NOTES.md",
+      "size": 5284,
+      "copied": true
+    }
+  ]
+}
